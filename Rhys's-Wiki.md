@@ -11,3 +11,4 @@ I am required to have a fully functionable ERD that will allow the developers to
 . created league table for both actor and director
 . created testing templates
 . created initial models
+. created seed data
